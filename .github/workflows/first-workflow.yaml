@@ -21,3 +21,6 @@ jobs:
 
       - name: Show Date
         run: date
+      
+      - name: Show git version
+        run: git --version 
